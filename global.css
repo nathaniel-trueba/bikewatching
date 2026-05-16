@@ -1,4 +1,5 @@
 body {
+  color-scheme: light;
   font: 100%/1.5 system-ui, sans-serif;
   display: flex;
   flex-flow: column;
@@ -17,11 +18,22 @@ header {
 
 header label {
   margin-left: auto;
+  display: flex;
+  flex-flow: row wrap;
+  align-items: baseline;
+  gap: 0.5em;
+}
+
+header label input[type='range'] {
+  flex: 1;
 }
 
 #selected-time,
 #any-time {
   display: block;
+  width: 100%;
+  text-align: right;
+  font-size: 0.85em;
 }
 
 #any-time {
